@@ -1,0 +1,24 @@
+version: "3.8"
+services:
+  rocm-pytorch:
+    build: .
+    container_name: mi50-ai-workspace
+    privileged: true
+    user: "0:0"
+    devices:
+      - "/dev/kfd:/dev/kfd"
+      - "/dev/dri:/dev/dri"
+    shm_size: '8gb'
+    ulimits:
+      memlock: -1
+      stack: 67108864
+    environment:
+      - HSA_OVERRIDE_GFX_VERSION=9.0.6
+    volumes:
+      - /mnt/iodrive/projects:/workspace/projects
+      - /mnt/iodrive2/ai-lab/datasets:/workspace/datasets
+    ports:
+      - "8888:8888"
+    working_dir: /workspace
+    command: jupyter notebook --ip=0.0.0.0 --allow-root --no-browser
+    restart: unless-stopped

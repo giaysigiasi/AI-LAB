@@ -1,0 +1,85 @@
+{
+  "course": "AI Learning Course for Experienced Developers",
+  "start_date": "2026-04-16",
+  "last_updated": "2026-04-16",
+  "total_weeks": 8,
+  "current_week": 1,
+  "overall_progress": 0,
+  "weeks": {
+    "1": {
+      "title": "Python for Developers",
+      "status": "in_progress",
+      "topics_completed": [],
+      "assignments_completed": [],
+      "notes": "",
+      "completion_percentage": 0
+    },
+    "2": {
+      "title": "AI Fundamentals & Mathematics",
+      "status": "not_started",
+      "topics_completed": [],
+      "assignments_completed": [],
+      "notes": "",
+      "completion_percentage": 0
+    },
+    "3": {
+      "title": "Machine Learning with Scikit-learn (Part 1)",
+      "status": "not_started",
+      "topics_completed": [],
+      "assignments_completed": [],
+      "notes": "",
+      "completion_percentage": 0
+    },
+    "4": {
+      "title": "Machine Learning with Scikit-learn (Part 2)",
+      "status": "not_started",
+      "topics_completed": [],
+      "assignments_completed": [],
+      "notes": "",
+      "completion_percentage": 0
+    },
+    "5": {
+      "title": "Deep Learning with PyTorch (Part 1)",
+      "status": "not_started",
+      "topics_completed": [],
+      "assignments_completed": [],
+      "notes": "",
+      "completion_percentage": 0
+    },
+    "6": {
+      "title": "Deep Learning with PyTorch (Part 2)",
+      "status": "not_started",
+      "topics_completed": [],
+      "assignments_completed": [],
+      "notes": "",
+      "completion_percentage": 0
+    },
+    "7": {
+      "title": "AI in Web Applications",
+      "status": "not_started",
+      "topics_completed": [],
+      "assignments_completed": [],
+      "notes": "",
+      "completion_percentage": 0
+    },
+    "8": {
+      "title": "Advanced Projects & Game AI",
+      "status": "not_started",
+      "topics_completed": [],
+      "assignments_completed": [],
+      "notes": "",
+      "completion_percentage": 0
+    }
+  },
+  "skills_learned": [],
+  "projects_completed": [],
+  "challenges_faced": [],
+  "resources_used": [],
+  "goals": [
+    "Master Python programming",
+    "Understand AI/ML fundamentals",
+    "Build practical AI applications",
+    "Integrate AI with web development",
+    "Create AI-powered games"
+  ]
+}
